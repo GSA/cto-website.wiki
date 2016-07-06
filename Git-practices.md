@@ -1,0 +1,1 @@
+For now, we're following the 18F model: [How we Git](https://github.com/18F/18f.gsa.gov/wiki/How-we-Git).
