@@ -1,7 +1,10 @@
 Welcome to the GSA CTO Website wiki!
 
-This wiki will contain information that supports the development of the CTO Website, including:
+This wiki contains architectural and administrative information that supports the development of the CTO Website.
 
-* Getting a local development environment up and running
-* Git practices
-* Issue prioritization and labeling
+Items of interest:
+
+* Getting a [[local development environment]] up and running
+* [[Git practices]]
+* [[Project management]]
+* [[Issue management]]
