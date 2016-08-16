@@ -15,5 +15,12 @@ Assuming you have all the prerequisites, all you need to do to get the CTO Websi
 git clone git@github.com:gsa/cto-website.git
 cd cto-website
 bundle install
+```
+
+This will give you a `cto-website` directory containing the site. The `bundle install` command installs the Ruby gems that are required to run Jekyll.
+
+To preview the site on your local machine:
+
+```
 bundle exec jekyll serve
 ```
