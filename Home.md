@@ -6,4 +6,3 @@ Items of interest:
 
 * Getting a [[local development environment]] up and running
 * [[Git practices]]
-* [[Issue management]]
