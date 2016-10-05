@@ -6,3 +6,4 @@ Items of interest:
 
 * Getting a [[local development environment]] up and running
 * [[Git practices]]
+* How to [[deploy and preview the website|Deploying the website]]
