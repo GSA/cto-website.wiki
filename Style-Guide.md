@@ -4,7 +4,7 @@ Generally, we start with the [U.S. Web Design Standards (USWDS)](https://standar
 
 # Headings
 
-The first-level (aka main) heading on a page is a `H1`. This should be the page's title and generally should be the first thing users see at the top of a page.
+The first-level (aka main) heading on a page is a `H1`. This should be the page's title and is usually the first thing users see at the top of a page.
 
 **If you are writing a page in HTML:**
 
