@@ -23,3 +23,19 @@ rake serve
 ```
 
 You should now be able to preview the site on your local machine at [http://localhost:4000/](http://localhost:4000/).
+
+You can see what other `rake` tasks are available by running:
+
+```
+rake -T
+```
+
+## Testing
+
+There are two types of tests: ESLint and HTML Proofer. ESLint verifies JavaScript code quality, while HTML Proofer checks HTML validity, checks basic accessibility, and detects broken links.
+
+To run all tests:
+
+```
+rake test
+```
