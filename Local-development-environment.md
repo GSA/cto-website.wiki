@@ -6,6 +6,8 @@ On your local development system, you will need:
 
 * **Ruby** - the version included with your OS should be okay, but for development it's better to install your own Ruby version via a version manager such as [rbenv](https://github.com/rbenv/rbenv)
 
+* **Node.js and npm** - *only if you need to manage vendor assets such as USWDS*
+
 ## Set up the local development environment
 
 First, install Ruby gem dependencies:
