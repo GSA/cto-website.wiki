@@ -8,14 +8,16 @@ On your local development system, you will need:
 
 ## Set up the local development environment
 
-This project makes use of 18F's [./go script](https://github.com/18F/go_script) to manage the local development environment.
-
-The `./go` script will automatically install all dependencies for you as needed.
-
-After cloning this project from GitHub, run `./go serve` to see the website on your local machine at [http://localhost:4000/](http://localhost:4000/).
+First, install Ruby gem dependencies:
 
 ```
-git clone git@github.com:gsa/cto-website.git
-cd cto-website
-./go serve
+bundle install
 ```
+
+Then you can run the site locally with live reloading:
+
+```
+rake serve
+```
+
+You should now be able to preview the site on your local machine at [http://localhost:4000/](http://localhost:4000/).
