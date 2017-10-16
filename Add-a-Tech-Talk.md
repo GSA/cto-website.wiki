@@ -23,7 +23,7 @@ Typically, after a Tech Talk concludes, we remove the registration form link and
 4. Edit [/_data/techtalks.yml](/GSA/cto-website/blob/dev/_data/techtalks.yml).
 5. Remove the registration URL from the `register:` line.
 6. Enter the file name for the slides PDF on the `slides:` line. prefix it with /assets/downloads/techtalks/ 
-For ex. /assets/downloads/techtalks/tech-talk-data-science
+For ex. /assets/downloads/techtalks/tech-talk-data-science.pdf
 7. Commit the feature branch
 8. Preview your changes at https://federalist.18f.gov/preview/GSA/cto-website/BRANCH_NAME/
 9. Open a pull request to merge the feature branch to Dev
