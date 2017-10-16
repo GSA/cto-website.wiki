@@ -17,7 +17,7 @@ The Tech Talk content is stored in a data file: [/_data/techtalks.yml](/GSA/cto-
 
 Typically, after a Tech Talk concludes, we remove the registration form link and add the slides from the Tech Talk.
 
-1. Upload the slides in PDF format to the [Tech Talks assets folder](/GSA/cto-website/blob/dev/assets/downloads/techtalks/).
+1. Upload the slides in PDF format to the [Tech Talks assets folder](/GSA/cto-website/blob/dev/assets/downloads/techtalks/). The file name should begin with tech-talk and then include the title of the talk. There should be no spaces in the name, use hyphens instead. Ex. tech-talk-data-science
 2. Edit [/_data/techtalks.yml](/GSA/cto-website/blob/dev/_data/techtalks.yml).
 3. Remove the registration URL from the `register:` line.
 4. Enter the URL to the slides PDF on the `slides:` line.
