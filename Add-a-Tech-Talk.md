@@ -19,10 +19,11 @@ Typically, after a Tech Talk concludes, we remove the registration form link and
 
 1. Create a feature branch based on the Master branch. Prefix it with your initials, an _ and then the change info. Ex. sc_new-techtalk. View this [tutorial](https://github.com/blog/1377-create-and-delete-branches) for help in creating branches on GitHub.
 2. Make the following changes in your feature branch
-3. Navigate to the [Tech Talks assets folder (assets/downloads/techtalks)](/GSA/cto-website/blob/dev/assets/downloads/techtalks/). Then upload the slides in PDF format. The file name should begin with tech-talk and then include the title of the talk. There should be no spaces in the name, use hyphens instead. Ex. tech-talk-data-science
+3. Navigate to the [Tech Talks assets folder (assets/downloads/techtalks)](/GSA/cto-website/blob/dev/assets/downloads/techtalks/). Then click the Upload button to upload the slides in PDF format. The file name should begin with tech-talk and then include the title of the talk. There should be no spaces in the name, use hyphens instead. Ex. tech-talk-data-science. Copy the name of this file to your clipboard. You will need this in the next step.
 4. Edit [/_data/techtalks.yml](/GSA/cto-website/blob/dev/_data/techtalks.yml).
 5. Remove the registration URL from the `register:` line.
-6. Enter the URL to the slides PDF on the `slides:` line.
+6. Enter the file name for the slides PDF on the `slides:` line. prefix it with /assets/downloads/techtalks/ 
+For ex. /assets/downloads/techtalks/tech-talk-data-science
 7. Commit the feature branch
 8. Preview your changes at https://federalist.18f.gov/preview/GSA/cto-website/BRANCH_NAME/
 9. Open a pull request to merge the feature branch to Dev
