@@ -2,7 +2,7 @@ The Tech Talk content is stored in a data file: [/_data/techtalks.yml](/GSA/cto-
 
 # Adding a Tech Talk
 
-1. Create a feature branch based on the Master branch. Prefix it with your initials, an _ and then the change info. Ex. sc_new-techtalk
+1. Create a feature branch based on the Master branch. Prefix it with your initials, an _ and then the change info. Ex. sc_new-techtalk. View this [tutorial](https://github.com/blog/1377-create-and-delete-branches) for help in creating branches on GitHub.
 2. Make the following changes in your feature branch
 3. Edit [/_data/techtalks.yml](/GSA/cto-website/blob/dev/_data/techtalks.yml).
 4. Copy and paste the entry for the previous Tech Talk to create a new entry at the top of the file.
