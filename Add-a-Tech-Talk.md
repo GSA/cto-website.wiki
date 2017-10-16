@@ -2,7 +2,7 @@ The Tech Talk content is stored in a data file: [/_data/techtalks.yml](/GSA/cto-
 
 # Adding a Tech Talk
 
-1. Create a feature branch. Prefix it with your initials, an _ and then the change info. Ex. sc_new-techtalk
+1. Create a feature branch based on the Master branch. Prefix it with your initials, an _ and then the change info. Ex. sc_new-techtalk
 2. Make the following changes in your feature branch
 3. Edit [/_data/techtalks.yml](/GSA/cto-website/blob/dev/_data/techtalks.yml).
 4. Copy and paste the entry for the previous Tech Talk to create a new entry at the top of the file.
@@ -10,8 +10,8 @@ The Tech Talk content is stored in a data file: [/_data/techtalks.yml](/GSA/cto-
 6. Make sure the `slides:` line is an empty value.
 7. Enter the URL to the registration form on the `register:` line.
 8. Commit the feature branch
-9. Push the feature branch to GitHub (preview your changes at https://federalist.18f.gov/preview/GSA/cto-website/BRANCH_NAME/)
-10. Open a pull request to merge the feature branch
+9. Preview your changes at https://federalist.18f.gov/preview/GSA/cto-website/BRANCH_NAME/
+10. Open a pull request to merge the feature branch to Dev
 
 # Updating a Tech Talk
 
