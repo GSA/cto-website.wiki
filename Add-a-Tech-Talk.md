@@ -26,4 +26,4 @@ Typically, after a Tech Talk concludes, we remove the registration form link and
 For ex. /assets/downloads/techtalks/tech-talk-data-science.pdf
 7. Commit the feature branch
 8. Preview your changes at https://federalist.18f.gov/preview/GSA/cto-website/BRANCH_NAME/
-9. Open a pull request to merge the feature branch to Dev
+9. Open a pull request to merge the feature branch to Dev. Do this by going to the root of your branch (click on cto-website, be sure your branch is listed in the Branch dropdown) then click on the green Compare & Pull Request button.
