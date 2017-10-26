@@ -10,7 +10,7 @@ The Tech Talk content is stored in a data file: [/_data/techtalks.yml](/GSA/cto-
 6. Make sure the `slides:` line is an empty value.
 7. Enter the URL to the registration form on the `register:` line.
 8. Commit the feature branch
-9. Preview your changes at https://federalist.18f.gov/preview/GSA/cto-website/BRANCH_NAME/ (where BRANCH_NAME is the name of your feature branch, ex sc_new-techtalk)
+9. Preview your changes at https://federalist.18f.gov/preview/gsa/cto-website/BRANCH_NAME/ (where BRANCH_NAME is the name of your feature branch, ex sc_new-techtalk)
 10. Open a pull request to merge the feature branch to `dev`.
 
 # Updating a Tech Talk
@@ -25,5 +25,5 @@ Typically, after a Tech Talk concludes, we remove the registration form link and
 6. Enter the file name for the slides PDF on the `slides:` line. prefix it with /assets/downloads/techtalks/ 
 For ex. /assets/downloads/techtalks/tech-talk-data-science.pdf
 7. Commit the feature branch
-8. Preview your changes at https://federalist.18f.gov/preview/GSA/cto-website/BRANCH_NAME/
+8. Preview your changes at https://federalist.18f.gov/preview/gsa/cto-website/BRANCH_NAME/
 9. Open a pull request to merge the feature branch to `dev`. Do this by going to the root of your branch (click on cto-website, be sure your branch is listed in the Branch dropdown) then click on the green Compare & Pull Request button.
