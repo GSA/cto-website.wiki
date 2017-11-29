@@ -1,9 +1,19 @@
+## How to contribute
+
 We generally follow the 18F model: [How we Git](https://github.com/18F/18f.gsa.gov/wiki/How-we-Git).
 
-Our default branch is `dev`, so make all pull requests (PRs) and commits on that branch. You can preview `dev` on Federalist at: https://federalist.18f.gov/preview/GSA/cto-website/dev/.
+If you have commit access to the repository:
 
-Once we are ready to move changes from development to production, we will merge `dev` into `master`.
+1. Create a feature branch
+2. Make your changes in your feature branch
+3. Commit and push your changes to your feature branch
+4. Preview your changes on Federalist at https://federalist.18f.gov/preview/gsa/cto-website/YOUR_FEATURE_BRANCH/ (where `YOUR_FEATURE_BRANCH` is the name of your branch)
+5. When all looks correct, open a pull request to the `master` branch
 
-## Feature branches
+As soon as your pull request is accepted, your changes will go to production.
 
-When you commit a feature branch (as explained in 18F's How we Git page) to the repository, you can preview that branch on Federalist. The URL for your feature branch will be: https://federalist.18f.gov/preview/GSA/cto-website/BRANCH_NAME/ (replace `BRANCH_NAME` with the name of your feature branch).
+## Resources
+
+* [Understanding the GitHub flow](https://guides.github.com/introduction/flow/)
+* [Creating and deleting branches](https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/)
+* [Creating a pull request](https://help.github.com/articles/creating-a-pull-request/)
