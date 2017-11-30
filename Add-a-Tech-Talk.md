@@ -2,7 +2,7 @@ The Tech Talk content is stored in a data file: [/_data/techtalks.yml](/GSA/cto-
 
 ## Adding a Tech Talk
 
-1. Create a feature branch based on the `master` branch. Prefix it with your initials, followed by `_`, and then a brief summary of the change (e.g., `sc_new-techtalk`). View this [tutorial](https://github.com/blog/1377-create-and-delete-branches) for help in creating branches on GitHub.
+1. Create a feature branch based on the `master` branch. Prefix it with your initials, followed by `_`, and then a brief summary of the change, e.g., `sc_new-techtalk` (see [branching tutorial](https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/)).
 2. Make the following changes **in your feature branch, not on `master`**:
     1. Edit `/_data/techtalks.yml`.
     2. Copy and paste the entry for the previous Tech Talk to create a new entry at the top of the file.
@@ -11,7 +11,7 @@ The Tech Talk content is stored in a data file: [/_data/techtalks.yml](/GSA/cto-
     5. Enter the URL to the registration form on the `register:` line.
     6. Commit the feature branch
 3. Preview your changes at https://federalist.18f.gov/preview/gsa/cto-website/BRANCH_NAME/ (where BRANCH_NAME is the name of your feature branch, e.g., `sc_new-techtalk`)
-4. Open a pull request to merge the feature branch to `master`.
+4. Open a pull request to merge the feature branch to `master` (see [pull request tutorial](https://help.github.com/articles/creating-a-pull-request/)).
 
 ## Updating a Tech Talk
 
@@ -25,4 +25,4 @@ Typically, after a Tech Talk concludes, we remove the registration form link and
     4. Enter the file name for the slides PDF on the `slides:` line. prefix it with /assets/downloads/techtalks/ (e.g., `/assets/downloads/techtalks/tech-talk-data-science.pdf`).
     5. Commit the feature branch
 3. Preview your changes at https://federalist.18f.gov/preview/gsa/cto-website/BRANCH_NAME/
-4. Open a pull request to merge the feature branch to `master`. Do this by going to the root of your branch (click on cto-website, be sure your branch is listed in the Branch dropdown) then click on the green Compare & Pull Request button.
+4. Open a pull request to merge the feature branch to `master` (see [pull request tutorial](https://help.github.com/articles/creating-a-pull-request/)).
