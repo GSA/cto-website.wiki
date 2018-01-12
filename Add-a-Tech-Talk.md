@@ -1,4 +1,4 @@
-The Tech Talk content is stored in a data file: [/_data/techtalks.yml](/GSA/cto-website/blob/dev/_data/techtalks.yml). Any time you want to add or edit a Tech Talk, the `techtalks.yml` file is the place to go.
+The Tech Talk content is stored in a data file: [/_data/techtalks.yml](/GSA/cto-website/blob/master/_data/techtalks.yml). Any time you want to add or edit a Tech Talk, the `techtalks.yml` file is the place to go.
 
 ## Adding a Tech Talk
 
